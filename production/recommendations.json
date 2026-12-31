@@ -1,0 +1,230 @@
+{
+  "Apple___Apple_scab": {
+    "symptoms": "Olive or brown patches.",
+    "action": "Inspect fruit and nearby young leaves.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Apple___Black_rot": {
+    "symptoms": "Irregular brown spots.",
+    "action": "Photograph affected fruit and branches too.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Apple___Cedar_apple_rust": {
+    "symptoms": "Bright orange lesions.",
+    "action": "Inspect both leaf surfaces.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Apple___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Blueberry___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "symptoms": "Pale powdery growth.",
+    "action": "Inspect the youngest shoots.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "symptoms": "Long gray rectangles between veins.",
+    "action": "Compare several lower leaves.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "symptoms": "Raised brown pustules.",
+    "action": "Check both surfaces of several leaves.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "symptoms": "Long tan lesions.",
+    "action": "Check nearby rows for similar patterns.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Corn_(maize)___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Grape___Black_rot": {
+    "symptoms": "Tan spots with dark margins.",
+    "action": "Photograph fruit clusters too.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "symptoms": "Striped discoloration between veins.",
+    "action": "Ask a viticulture specialist to inspect the vine.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "symptoms": "Irregular brown patches.",
+    "action": "Check for damaged fruit and shoots.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Grape___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "symptoms": "Uneven blotchy yellowing.",
+    "action": "Contact your local plant health authority promptly and avoid moving plant material.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening"
+  },
+  "Peach___Bacterial_spot": {
+    "symptoms": "Small dark spots or holes.",
+    "action": "Inspect fruit and shoots.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Peach___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "symptoms": "Small dark lesions.",
+    "action": "Inspect neighboring plants and fruit.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Pepper,_bell___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Potato___Early_blight": {
+    "symptoms": "Brown spots with concentric rings.",
+    "action": "Compare older and newer leaves.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Potato___Late_blight": {
+    "symptoms": "Expanding water-soaked patches.",
+    "action": "Seek prompt local confirmation before handling plants.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Potato___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Raspberry___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Soybean___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Squash___Powdery_mildew": {
+    "symptoms": "White powdery patches.",
+    "action": "Inspect older leaves and undersides.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Strawberry___Leaf_scorch": {
+    "symptoms": "Clusters of purple spots.",
+    "action": "Check whether leaves are drying from the edges.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Strawberry___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://ipm.ucanr.edu/agriculture/"
+  },
+  "Tomato___Bacterial_spot": {
+    "symptoms": "Small dark lesions.",
+    "action": "Check leaves and fruit on nearby plants.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Early_blight": {
+    "symptoms": "Brown concentric rings.",
+    "action": "Compare older leaves first.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Late_blight": {
+    "symptoms": "Water-soaked patches with pale margins.",
+    "action": "Seek prompt local confirmation.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Leaf_Mold": {
+    "symptoms": "Yellow areas above olive growth.",
+    "action": "Inspect leaf undersides.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "symptoms": "Small circular spots with pale centers.",
+    "action": "Examine older leaves.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "symptoms": "Fine pale stippling or webbing.",
+    "action": "Inspect undersides with a magnifier.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/yard-and-garden-insects/spider-mites"
+  },
+  "Tomato___Target_Spot": {
+    "symptoms": "Brown spots with rings.",
+    "action": "Photograph fruit and stems for comparison.",
+    "prevention": "Monitor nearby plants and avoid transferring suspect material between growing areas.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "symptoms": "Small curled leaves with yellow edges.",
+    "action": "Inspect new growth and check for whiteflies.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "symptoms": "Mottled light and dark patches.",
+    "action": "Arrange testing before handling other plants.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  },
+  "Tomato___healthy": {
+    "symptoms": "No matching disease pattern detected.",
+    "action": "Inspect new growth and both leaf surfaces regularly.",
+    "prevention": "Use clean tools between plants and inspect incoming plant material.",
+    "source": "https://extension.umn.edu/solve-problem/plant-diseases"
+  }
+}

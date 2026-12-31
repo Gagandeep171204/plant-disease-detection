@@ -1,0 +1,10 @@
+architecture: resnet50
+epochs: 25
+batch: 16
+workers: 2
+seed: 42
+lr: 0.001
+tune_lr: 0.0001
+weight_decay: 0.0001
+patience: 5
+frozen_epochs: 5

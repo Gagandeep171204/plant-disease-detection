@@ -1,0 +1,20 @@
+{
+  "architecture": "efficientnet_b0",
+  "version": "efficientnet_b0_20261227_095550",
+  "preprocessing": [
+    224,
+    [
+      0.485,
+      0.456,
+      0.406
+    ],
+    [
+      0.229,
+      0.224,
+      0.225
+    ]
+  ],
+  "threshold": 0.6,
+  "revision": "9e97599868962bd0079b8db4b7f1efa9185fa1e7",
+  "manifest": "53d3927d9e23a2ee54b8b33b0479c63271f036d932cac7b255d99276b4226946"
+}

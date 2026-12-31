@@ -1,0 +1,15 @@
+Dataset/
+.codegraph/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+artifacts/
+reports/
+.env*
+.streamlit/secrets.toml
+.DS_Store
+*.part
+*.docx
