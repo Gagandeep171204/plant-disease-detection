@@ -9,3 +9,7 @@ Use the GitHub repository root as the working directory. Set the entry point to 
 5. Roll back by restoring the last verified source and bundle together and rebooting the app. If no previous revision is available, disable predictions until a verified release is ready.
 
 There is no database, user history or server-side photo archive. The Streamlit server sees the image during processing. Platform networking and diagnostic logs remain subject to hosting policies.
+
+## Continuous integration
+
+The GitHub Actions workflow is provided as [a template](ci.yml). To enable it with workflow write access, move it to `.github/workflows/ci.yml`. Local checks run with `make check`.
